@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SWARM IT",
+    "description": "Adds a SWARM IT switch to the composer's bottom model-selector root menu, right after Agent teamwork. Off by default; saved per root Session and shared across its subagent tree. When on, the Host adds a tunable system-prompt section that tells the model to assess task difficulty and choose a proportionate number of parallel subagents, using DSH's live subagent limit only as a hard ceiling and never spawning just to fill slots. Typing unquoted swarm it in a root composer also turns the switch on automatically; double-quoted occurrences do not trigger it. It also asks teammates to avoid overlapping write scopes, wait for and integrate results, exchange findings via direct messages, keep shared intermediate notes, and use the shared task board when its tools are available. UI-only (no agent tool); independent of Agent teamwork; off contributes no guidance. Disabling or uninstalling removes the row and section. The guidanceTemplate config (requires {{limit}}) is described in the README."
+  }
+}

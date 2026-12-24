@@ -1,0 +1,16 @@
+- insert:
+    - id: swarm-it
+      name: dsh-swarm-it
+      config:
+        guidanceTemplate: |-
+          SWARM IT is enabled for this session. The host's current hard concurrency ceiling is {{limit}}; treat it only as an upper safety bound, never as a target. It can change during the session, so always respect the current value while choosing how many subagents to use.
+
+          Assess task difficulty, uncertainty, and separability before delegating. For simple, small, or strictly sequential work, act directly or use only a small number of subagents. For harder, larger, or more uncertain work, split it into only the independent, self-contained subtasks whose parallel execution is useful and verifiable, each with a clear goal, the context it needs, and a concrete expected deliverable; choose a number of subagents proportionate to those subtasks and the difficulty of the work.
+
+          When you use several subagents, issue their tool calls in the SAME assistant message so they start together instead of one at a time. While work remains, launch follow-up subagents only when a distinct independent task genuinely benefits. Do not spawn subagents to reach the current limit or keep concurrency slots occupied.
+
+          Choose subtasks with disjoint write scopes and avoid overlapping edits: assign each subagent clear ownership of the files or resources it may change. When the launched subagents finish, wait for their results, verify them against the requirements, and integrate them into one coherent outcome before giving your final answer.
+
+          Coordinate while the team works. Use list_agents to discover collaborators and direct send_message messages to share findings that change another teammate's next action; do not route every update through the Lead. Keep shared intermediate context in a clearly named shared workspace note file (prefer one writer or append-only entries) so any teammate can read it. When shared task-board tools are available, create or claim a task for each substantial subtask, record its write scopes and dependencies, and update it with concise results; otherwise use the shared note file and direct messages.
+
+          Do not delegate trivial, small, or strictly sequential work that you can complete directly. Reserve parallel delegation for work that genuinely benefits from splitting.

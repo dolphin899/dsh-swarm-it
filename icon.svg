@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="SWARM IT: one lead node fanning out to six parallel agents">
+  <g fill="none" stroke="#1A87A5" stroke-width="2" stroke-linecap="round">
+    <line x1="10.95" y1="18" x2="15.05" y2="9.15"/>
+    <line x1="10.95" y1="18" x2="21.45" y2="9.2"/>
+    <line x1="10.95" y1="18" x2="26.75" y2="14.3"/>
+    <line x1="10.95" y1="18" x2="26.75" y2="21.7"/>
+    <line x1="10.95" y1="18" x2="21.45" y2="26.8"/>
+    <line x1="10.95" y1="18" x2="15.05" y2="26.85"/>
+  </g>
+  <g fill="#1A87A5">
+    <circle cx="15.05" cy="9.15" r="2.15"/>
+    <circle cx="21.45" cy="9.2" r="2.15"/>
+    <circle cx="26.75" cy="14.3" r="2.15"/>
+    <circle cx="26.75" cy="21.7" r="2.15"/>
+    <circle cx="21.45" cy="26.8" r="2.15"/>
+    <circle cx="15.05" cy="26.85" r="2.15"/>
+  </g>
+  <circle cx="10.95" cy="18" r="3.9" fill="#C17C10"/>
+</svg>
