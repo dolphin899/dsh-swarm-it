@@ -579,7 +579,7 @@ window.__ModuleLoader__.load({
 
           // Only expose the row once the namespace actually exists on the
           // Client Remote service. Disposing the scope removes both.
-          scope.inject(['remote.swarmIt'], function (swarmScope) {
+          scope.inject(['remote:swarmIt'], function (swarmScope) {
             const swarmIt = swarmScope.remote.swarmIt;
 
             // Stable business face: sessionId is passed explicitly, so these

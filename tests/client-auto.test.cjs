@@ -247,6 +247,12 @@ function assert(condition, message) {
     h.unmount();
   }
 
+  // Compatibility guards for the DSH 0.4 runtime surface.
+  const pkg = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8'));
+  assert(pkg.engines && pkg.engines.dsh === '^0.4.0-rc.1', 'engines.dsh targets DSH 0.4.0-rc.1');
+  assert(source.includes("scope.inject(['remote:swarmIt']"), 'Client injects the current remote:<namespace> key');
+  assert(!source.includes("scope.inject(['remote.swarmIt']"), 'Client does not use the old dotted remote service key');
+
   console.log(`PASS: ${phraseCases.length} phrase cases + 7 watcher scenarios`);
 })().catch(error => {
   console.error(error.stack || error);
