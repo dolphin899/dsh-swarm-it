@@ -6,7 +6,7 @@
 
 ## Install
 
-Requires a DSH `0.4.0-rc.1`-compatible runtime (`>=0.4.0-rc.1 <0.5`). Put this repository directory somewhere accessible, open **Plugins** in DSH, choose **Add plugin**, and select the directory. Enable the plugin row if it is not already active. On a host where the `plugin_manager` tool is available, install the same directory with `action: install_bundle` and its absolute path as `target`.
+Requires a DSH `0.4.1-alpha.1`-compatible runtime (`>=0.4.1-alpha.1 <0.5`). Put this repository directory somewhere accessible, open **Plugins** in DSH, choose **Add plugin**, and select the directory. Enable the plugin row if it is not already active. On a host where the `plugin_manager` tool is available, install the same directory with `action: install_bundle` and its absolute path as `target`.
 
 After it loads, the SWARM IT row appears in each root Session's model menu. The runtime files are `index.js` (Host), `client.js` (Client), and `cordis.patch.yml` (bundle patch).
 
@@ -82,7 +82,7 @@ The row has no Config schema or settings page. To customize it, add a profile-le
 - It is guidance to the model, not a hard concurrency gate. DSH's subagent service continues to enforce its own limit, and no model is guaranteed to follow the guidance.
 - Raising DSH's `maxActiveSubagents` toward `Number.MAX_SAFE_INTEGER` effectively removes the practical ceiling; the guidance still asks the model to choose by task difficulty rather than fill the limit, but high token/CPU use remains an operator risk.
 - Auto-enable is as-you-type detection, not a submission hook; an immediate Enter can race the enable round-trip. It also does not fire for subagent Sessions, double-quoted text, or drafts restored on mount; backticks are not treated as double quotes, so `swarm it` inside backticks still triggers it.
-- Requires a DSH 0.4.0-rc.1-compatible runtime: `>=0.4.0-rc.1 <0.5`. The Client injects the associated Remote service with the current `remote:<namespace>` Cordis key form.
+- Requires a DSH 0.4.1-alpha.1-compatible runtime: `>=0.4.1-alpha.1 <0.5`. The Client injects the associated Remote service with the current `remote:<namespace>` Cordis key form.
 
 ## Development checks
 
